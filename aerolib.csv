@@ -162710,3 +162710,8 @@ OIHSVeRJUFU sceVnaUtilUnregisterUser
 QifBVbfkY+Y zError
 ZSfAajJDIjA zlibCompileFlags
 liV+GBe30iI zlibVersion
+1r0tse0IXgU sceVideoOutIsOutputSupportedByMonitorInfo
+IQMqDChUkMM sceVideoOutDebugAdd8kPrivilege
+P5UKZX0gZu0 sceVideoOutDebugAddAspectRatio21_9Privilege
+iPcTl5Mq7a8 sceVideoOutDebugAddAspectRatio32_9Privilege
+c-F4XSW6nTI sceVideoOutSwitchBusFor64bpp
